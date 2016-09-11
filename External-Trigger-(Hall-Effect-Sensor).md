@@ -1,3 +1,5 @@
-Brief placeholder to get the page
+The hardware diagram below is a very simple setup. A [Honeywell SS460S](http://uk.rs-online.com/web/p/hall-effect-sensors/8223775/) latching hall effect sensor is triggered by magnets attached to the rotating roasting drum.
+
+The switch state is used by the code running on the ESP8266, in my case, an [Adafruit ESP8266 Huzzah Feather](https://www.adafruit.com/products/2821), powered by a 1200mAh LiPo battery. There are a couple of LED's for status (maybe one day a small display?). I've also added an I2C based [Temperature & Humidity sensor](https://www.adafruit.com/products/2857) while I was building the board, not currently broadcasting the data from that, but will do - made sense to add while the soldering iron was hot, and before the [Sugru](https://sugru.com/) has set.
 
 ![Fritzing Breadboard View](https://github.com/rswift/wifi-temperature-broadcast/blob/master/Resources/Fritzing%20Breadboard%20View.png)
