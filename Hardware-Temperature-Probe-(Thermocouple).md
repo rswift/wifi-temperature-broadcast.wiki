@@ -1,0 +1,5 @@
+The hardware diagram below is a very simple setup. An [Adafruit K-Type thermocouple amplifier](https://www.adafruit.com/products/269) with [corresponding thermocouple](https://www.adafruit.com/products/270) is physically inserted into the roasting drum of a Gene Café CBR-101 to provide bean mass temperature readings.
+
+The [code](https://github.com/rswift/wifi-temperature-broadcast/tree/master/WiFiTemperatureBroadcast) runs on an [Adafruit ESP8266 Huzzah Feather](https://www.adafruit.com/products/2821), powered by a 1200mAh LiPo battery. Due to space, a single, RGB LED is used for status indication. All held on with [Sugru](https://sugru.com/) and hope!
+
+![Fritzing Breadboard View](https://github.com/rswift/wifi-temperature-broadcast/blob/master/Resources/Fritzing%20Thermocouple%20-%20Breadboard%20View.png)
